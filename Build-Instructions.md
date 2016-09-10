@@ -5,8 +5,10 @@
 * I2C OLED screen from Adafruit ([lin](https://www.adafruit.com/product/931))
 * RFID Reader ([link](http://rfidshop.net/em4100tk4100so-117845em4305-lf-rfid-moduledthink302tmodule-p-464.html ))
 * 9v battery clip
-
-TBD 
+* L4940V5 voltage regulator
+* 0.1 uF capacitor
+* 22 uF capacitor
+* access to a 3D printer for the case
 
 # Steps
 

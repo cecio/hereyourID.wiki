@@ -2,4 +2,12 @@
 # Parts List
 
 * Flora board from Adafruit ([link](https://www.adafruit.com/product/659))
-* TBD...
+* I2C OLED screen from Adafruit ([lin](https://www.adafruit.com/product/931))
+* RFID Reader ([link](http://rfidshop.net/em4100tk4100so-117845em4305-lf-rfid-moduledthink302tmodule-p-464.html ))
+* 9v battery clip
+
+TBD 
+
+# Steps
+
+TBD

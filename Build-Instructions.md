@@ -43,6 +43,10 @@ Now we have to mount the Flora board, the screen and solder everything. The flor
 I summarize the connections here:
 * all power lines need to be connected to VBATT 
 * connect the GND as you prefer on the available connections point (from RFID, screen and battery)
-* connect the serial from RFID reader to D9 and D10. Don't worry if you invert them, you can revers in the code
+* connect the serial from RFID reader to D9 and D10. Don't worry if you invert them, you can reverse in the code
 * SDA and SCL coming from the screen must go to the proper connections on Flora
 * if you use an OLED screen with a RESET line, attach it to D6
+
+## Load the code
+
+Now you can open Arduino IDE and load the code from GITHUB

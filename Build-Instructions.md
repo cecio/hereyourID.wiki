@@ -35,3 +35,14 @@ The reader has an USB port, and the connections are replicated on the right side
 The 5v and ground are the sides connections, the serial are the two in the center:
 
 ![rfid](https://cloud.githubusercontent.com/assets/10587300/18410908/95c2c552-776c-11e6-9e8d-b65ac8aecf92.JPG)
+
+## Mount the controller
+
+Now we have to mount the Flora board, the screen and solder everything. The flora board is mount on a custom stand (available with the case on Thingverse, put a bit of glue to hold it)
+![flora](https://cloud.githubusercontent.com/assets/10587300/18410910/95c7b9ae-776c-11e6-92b8-278c703461f2.JPG)
+I summarize the connections here:
+* all power lines need to be connected to VBATT 
+* connect the GND as you prefer on the available connections point (from RFID, screen and battery)
+* connect the serial from RFID reader to D9 and D10. Don't worry if you invert them, you can revers in the code
+* SDA and SCL coming from the screen must go to the proper connections on Flora
+* if you use an OLED screen with a RESET line, attach it to D6

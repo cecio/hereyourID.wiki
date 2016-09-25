@@ -12,4 +12,8 @@
 
 # Steps
 
-TBD
+## Power supply block
+
+I'm powering the project using a 9v battery. We need to bring this to 5v for the controller and the RFID reader. The power supply block is based on the L4940V5 voltage regulator and the two capacitors. To build it you can refer to the voltage regulator datasheed or have a look to the following pictures.
+I cut a matrix board:
+![ps1](https://cloud.githubusercontent.com/assets/10587300/18410906/95c17346-776c-11e6-860a-56a18a30431a.JPG)

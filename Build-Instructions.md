@@ -15,13 +15,12 @@
 ## Power supply block
 
 I'm powering the project using a 9v battery. We need to bring this to 5v for the controller and the RFID reader. The power supply block is based on the L4940V5 voltage regulator and the two capacitors. To build it you can refer to the voltage regulator datasheed or have a look to the following pictures.
-I cut a matrix board:
+I cut a matrix board. Put some hot glue on the incoming and outgoing wires soldering point to make them stronger.
 ![ps1](https://cloud.githubusercontent.com/assets/10587300/18410906/95c17346-776c-11e6-860a-56a18a30431a.JPG)
 the 22uF capacitor is the one nearest to the 9v battery clip. This is the reverse of the board:
 ![ps2](https://cloud.githubusercontent.com/assets/10587300/18410905/95bed398-776c-11e6-9d4e-a98d652ad0d8.JPG)
 then place it in the case as follow (the case is available on Thingverse)
 ![ps3](https://cloud.githubusercontent.com/assets/10587300/18410909/95c4c546-776c-11e6-8aa2-428426de084a.JPG)
-put some hot glue on the incoming and outgoing wires soldering point to make them more strong
 
 ## Power Switch
 

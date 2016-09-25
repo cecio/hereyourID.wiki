@@ -30,7 +30,8 @@ I added on the side of the case a power switch. I used one I had in my lab, you 
 
 ## Mount the reader
 
-So, we are almost finished. Now we can mount the RFID reader on the two mounting point and hot glue the copper coil in place. Before placing the board, you have to solder 4 wires from the RFID board:
+So, we are almost finished. Now we can mount the RFID reader on the two mounting point and hot glue the copper coil in place. Before placing the board, you have to solder 4 wires from the RFID board.
 The reader has an USB port, and the connections are replicated on the right side of the board (looking at the picture). The 4 connections are for 5v, GND, RX and TX. You'll have to connect these to the Flora board accordingly.
+The 5v and ground are the sides connections, the serial are the two in the center:
 
 ![rfid](https://cloud.githubusercontent.com/assets/10587300/18410908/95c2c552-776c-11e6-9e8d-b65ac8aecf92.JPG)

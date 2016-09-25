@@ -21,6 +21,7 @@ the 22uF capacitor is the one nearest to the 9v battery clip. This is the revers
 ![ps2](https://cloud.githubusercontent.com/assets/10587300/18410905/95bed398-776c-11e6-9d4e-a98d652ad0d8.JPG)
 then place it in the case as follow (the case is available on Thingverse)
 ![ps3](https://cloud.githubusercontent.com/assets/10587300/18410909/95c4c546-776c-11e6-8aa2-428426de084a.JPG)
+put some hot glue on the incoming and outgoing wires soldering point to make them more strong
 
 ## Power Switch
 

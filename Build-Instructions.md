@@ -2,7 +2,7 @@
 # Parts List
 
 * Flora board from Adafruit ([link](https://www.adafruit.com/product/659))
-* I2C OLED screen from Adafruit ([link](https://www.adafruit.com/product/931))
+* I2C OLED screen from SeeedStudio or ([link](https://www.seeedstudio.com/Grove-OLED-Display-0.96%22-p-781.html)) Adafruit ([link](https://www.adafruit.com/product/931))
 * RFID Reader ([link](http://rfidshop.net/em4100tk4100so-117845em4305-lf-rfid-moduledthink302tmodule-p-464.html ))
 * 9v battery clip
 * L4940V5 voltage regulator

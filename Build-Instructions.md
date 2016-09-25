@@ -27,3 +27,10 @@ then place it in the case as follow (the case is available on Thingverse)
 I added on the side of the case a power switch. I used one I had in my lab, you can use whatever you want.
 **NOTE: in the following picture I interrupted the line after the voltage regulator. This is going to drain your battery even when the switch is off. It's better to break the line before, so interrupt the red wire of the 9v battery clip. I already fixed this, but I don't have a clear pitcure :-)**
 ![ps4](https://cloud.githubusercontent.com/assets/10587300/18410907/95c22e9e-776c-11e6-9bba-fdc330a98959.JPG)
+
+## Mount the reader
+
+So, we are almost finished. Now we can mount the RFID reader on the two mounting point and hot glue the copper coil in place. Before placing the board, you have to solder 4 wires from the RFID board:
+The reader has an USB port, and the connections are replicated on the right side of the board (looking at the picture). The 4 connections are for 5v, GND, RX and TX. You'll have to connect these to the Flora board accordingly.
+
+![rfid](https://cloud.githubusercontent.com/assets/10587300/18410908/95c2c552-776c-11e6-9e8d-b65ac8aecf92.JPG)

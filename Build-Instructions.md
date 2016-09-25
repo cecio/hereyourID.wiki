@@ -21,3 +21,9 @@ the 22uF capacitor is the one nearest to the 9v battery clip. This is the revers
 ![ps2](https://cloud.githubusercontent.com/assets/10587300/18410905/95bed398-776c-11e6-9d4e-a98d652ad0d8.JPG)
 then place it in the case as follow (the case is available on Thingverse)
 ![ps3](https://cloud.githubusercontent.com/assets/10587300/18410909/95c4c546-776c-11e6-8aa2-428426de084a.JPG)
+
+## Power Switch
+
+I added on the side of the case a power switch. I used one I had in my lab, you can use whatever you want.
+**NOTE: in the following picture I interrupted the line after the voltage regulator. This is going to drain your battery even when the switch is off. It's better to break the line before, so interrupt the red wire of the 9v battery clip. I already fixed this, but I don't have a clear pitcure :-)**
+![ps4](https://cloud.githubusercontent.com/assets/10587300/18410907/95c22e9e-776c-11e6-9bba-fdc330a98959.JPG)

@@ -8,7 +8,7 @@
 * L4940V5 voltage regulator
 * 0.1 uF capacitor
 * 22 uF capacitor
-* access to a 3D printer for the case
+* access to a 3D printer for the case ([link]http://www.thingiverse.com/thing:1764213)
 
 # Steps
 
